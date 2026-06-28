@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contactez STEVYX — pour toute question sur nos services digitaux, partenariat éditorial ou support client. Basé à Abidjan, Côte d'Ivoire.">
+<title>Contact — STEVYX</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.page-hero {
+  border-bottom: 1px solid var(--bord);
+  padding: 80px 24px 64px; text-align: center;
+}
+.page-hero h1 { font-size: clamp(2.4rem, 6vw, 4rem); margin-bottom: 16px; }
+.page-hero h1 em { font-style: italic; color: var(--or); }
+.page-hero .lead {
+  font-size: 1.05rem; color: var(--gris-clair);
+  max-width: 540px; margin: 0 auto; line-height: 1.75;
+}
+
+.contact-layout {
+  max-width: 1000px; margin: 0 auto; padding: 72px 24px;
+  display: grid; grid-template-columns: 1fr 380px; gap: 64px;
+}
+
+/* FORM */
+.form-group { margin-bottom: 20px; }
+.form-label {
+  display: block; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--gris); margin-bottom: 8px;
+}
+.form-input, .form-select, .form-textarea {
+  width: 100%; background: var(--noir-2); border: 1px solid var(--bord);
+  color: var(--blanc); padding: 12px 16px; border-radius: 2px; font-size: 0.9rem;
+  font-family: 'DM Sans', sans-serif; outline: none;
+  transition: border-color 0.2s;
+}
+.form-input:focus, .form-select:focus, .form-textarea:focus { border-color: var(--or); }
+.form-select { appearance: none; cursor: pointer; }
+.form-textarea { min-height: 140px; resize: vertical; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-submit {
+  width: 100%; background: var(--or); color: var(--noir);
+  border: none; padding: 14px; border-radius: 2px; font-size: 0.82rem;
+  font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+  cursor: pointer; transition: background 0.2s; font-family: 'DM Sans', sans-serif;
+  margin-top: 8px;
+}
+.form-submit:hover { background: var(--or-clair); }
+.form-note { font-size: 0.75rem; color: var(--gris); margin-top: 12px; line-height: 1.6; }
+
+/* SUCCESS */
+.form-success {
+  display: none; text-align: center; padding: 48px 24px;
+  background: var(--noir-2); border: 1px solid var(--bord); border-radius: 2px;
+}
+.form-success.show { display: block; }
+.form-success .icon { font-size: 2.5rem; margin-bottom: 16px; }
+.form-success h3 { font-size: 1.4rem; margin-bottom: 10px; }
+.form-success p { color: var(--gris); font-size: 0.9rem; }
+
+/* INFO SIDEBAR */
+.info-block { margin-bottom: 36px; }
+.info-title {
+  font-size: 0.65rem; letter-spacing: 0.28em; text-transform: uppercase;
+  color: var(--or); margin-bottom: 16px; display: block;
+}
+.info-item {
+  display: flex; align-items: flex-start; gap: 14px;
+  padding: 16px 0; border-bottom: 1px solid var(--bord);
+}
+.info-item:last-child { border-bottom: none; }
+.info-icon { font-size: 1.2rem; flex-shrink: 0; margin-top: 2px; }
+.info-text p { font-size: 0.85rem; color: var(--blanc); margin-bottom: 2px; }
+.info-text span { font-size: 0.78rem; color: var(--gris); }
+
+.faq-block { margin-top: 40px; }
+.faq-item {
+  padding: 16px 0; border-bottom: 1px solid var(--bord);
+}
+.faq-item:last-child { border-bottom: none; }
+.faq-q { font-size: 0.88rem; color: var(--blanc); margin-bottom: 6px; font-weight: 500; }
+.faq-a { font-size: 0.82rem; color: var(--gris); line-height: 1.65; }
+
+@media (max-width: 768px) {
+  .contact-layout { grid-template-columns: 1fr; gap: 40px; }
+  .form-row { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">STEVY<span>X</span></a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="index.html#business">Business</a></li>
+      <li><a href="index.html#mode">Mode</a></li>
+      <li><a href="index.html#tech">Tech</a></li>
+      <li><a href="about.html">À Propos</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="index.html#services" class="nav-btn">Nos Services</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <span class="eyebrow">Nous écrire</span>
+  <h1>Contactez <em>STEVYX</em></h1>
+  <p class="lead">Une question sur nos services, un partenariat, ou simplement envie d'échanger ? Réponse garantie sous 48h.</p>
+</div>
+
+<div class="contact-layout">
+
+  <!-- FORMULAIRE -->
+  <div>
+    <form id="contactForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="prenom">Prénom</label>
+          <input class="form-input" type="text" id="prenom" name="prenom" placeholder="Kouamé" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="nom">Nom</label>
+          <input class="form-input" type="text" id="nom" name="nom" placeholder="Koné" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="email">Adresse e-mail</label>
+        <input class="form-input" type="email" id="email" name="email" placeholder="vous@exemple.com" required>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="sujet">Sujet de votre demande</label>
+        <select class="form-select" id="sujet" name="sujet" required>
+          <option value="" disabled selected>— Choisir un sujet —</option>
+          <option value="service-site">Création de site web</option>
+          <option value="service-logo">Logo & identité visuelle</option>
+          <option value="service-ebook">Ebooks</option>
+          <option value="marketplace">Vente sur la marketplace</option>
+          <option value="affiliation">Programme d'affiliation</option>
+          <option value="partenariat">Partenariat éditorial</option>
+          <option value="autre">Autre demande</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="message">Votre message</label>
+        <textarea class="form-textarea" id="message" name="message" placeholder="Décrivez votre projet ou votre question..." required></textarea>
+      </div>
+      <button type="submit" class="form-submit">Envoyer le message</button>
+      <p class="form-note">
+        En soumettant ce formulaire, vous acceptez que vos données soient utilisées pour traiter votre demande conformément à notre
+        <a href="privacy.html" style="color:var(--or)">politique de confidentialité</a>.
+      </p>
+    </form>
+    <div class="form-success" id="formSuccess">
+      <div class="icon">✅</div>
+      <h3>Message envoyé !</h3>
+      <p>Merci de nous avoir contactés. Nous vous répondrons dans les 48 heures ouvrées.</p>
+    </div>
+  </div>
+
+  <!-- INFO SIDEBAR -->
+  <aside>
+    <div class="info-block">
+      <span class="info-title">Nos coordonnées</span>
+      <div class="info-item">
+        <span class="info-icon">📍</span>
+        <div class="info-text">
+          <p>Abidjan, Côte d'Ivoire</p>
+          <span>Cocody, Plateau & online</span>
+        </div>
+      </div>
+      <div class="info-item">
+        <span class="info-icon">📧</span>
+        <div class="info-text">
+          <p>contact@stevyx.com</p>
+          <span>Réponse sous 48h ouvrées</span>
+        </div>
+      </div>
+      <div class="info-item">
+        <span class="info-icon">💬</span>
+        <div class="info-text">
+          <p>WhatsApp Business</p>
+          <span>Pour les urgences et devis rapides</span>
+        </div>
+      </div>
+      <div class="info-item">
+        <span class="info-icon">🕐</span>
+        <div class="info-text">
+          <p>Lun – Sam · 8h – 20h GMT</p>
+          <span>Heure d'Abidjan (UTC+0)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-block">
+      <span class="info-title">Questions fréquentes</span>
+      <div class="faq-item">
+        <p class="faq-q">Quels modes de paiement acceptez-vous ?</p>
+        <p class="faq-a">Wave, MTN Mobile Money, Orange Money et virement bancaire. Aucun frais supplémentaire.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Combien de temps pour créer mon site ?</p>
+        <p class="faq-a">Entre 5 et 14 jours selon la complexité, après validation du brief et de la maquette.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Le programme d'affiliation est-il gratuit ?</p>
+        <p class="faq-a">Oui, l'inscription est entièrement gratuite. Vous gagnez 15% sur chaque vente générée.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Puis-je vendre mes propres produits sur STEVYX ?</p>
+        <p class="faq-a">Oui, via notre marketplace. Création de boutique gratuite, commission de 8% par vente.</p>
+      </div>
+    </div>
+  </aside>
+
+</div>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <p class="footer-brand-name">STEVY<span>X</span></p>
+      <p class="footer-tagline">Magazine digital indépendant dédié au business, à la mode et à la tech pour l'entrepreneur africain.</p>
+    </div>
+    <div>
+      <p class="footer-col-title">Magazine</p>
+      <ul class="footer-links">
+        <li><a href="index.html#business">Business</a></li>
+        <li><a href="index.html#mode">Mode</a></li>
+        <li><a href="index.html#tech">Tech</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Services</p>
+      <ul class="footer-links">
+        <li><a href="index.html#services">Ebooks</a></li>
+        <li><a href="index.html#services">Sites Web</a></li>
+        <li><a href="index.html#services">Logos</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Infos</p>
+      <ul class="footer-links">
+        <li><a href="about.html">À Propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="privacy.html">Confidentialité</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 STEVYX · Abidjan, Côte d'Ivoire · Tous droits réservés</p>
+    <div style="display:flex;gap:16px">
+      <a href="privacy.html">Politique de confidentialité</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('hamburger').addEventListener('click', function() {
+    document.getElementById('navMenu').classList.toggle('open');
+  });
+
+  document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    this.style.display = 'none';
+    document.getElementById('formSuccess').classList.add('show');
+  });
+</script>
+</body>
+</html>
